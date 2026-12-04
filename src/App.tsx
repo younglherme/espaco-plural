@@ -9,6 +9,7 @@ import Agenda from './pages/Agenda'
 import Profissionais from './pages/Profissionais'
 import ProfissionalDetalhe from './pages/ProfissionalDetalhe'
 import Salas from './pages/Salas'
+import Consulta from './pages/Consulta'
 
 export default function App() {
   const [sessao, setSessao] = useState<Session | null | undefined>(supabase ? undefined : null)
@@ -45,6 +46,7 @@ function Casca({ email }: { email: string | null }) {
           <NavLink to="/agenda">Agenda</NavLink>
           <NavLink to="/profissionais">Profissionais</NavLink>
           <NavLink to="/salas">Salas</NavLink>
+          <NavLink to="/consulta">Consulta</NavLink>
         </nav>
         <div className="usuario">
           {supabase ? (
@@ -69,6 +71,7 @@ function Casca({ email }: { email: string | null }) {
           <Route path="/profissionais" element={<Profissionais />} />
           <Route path="/profissionais/:id" element={<ProfissionalDetalhe />} />
           <Route path="/salas" element={<Salas />} />
+          <Route path="/consulta" element={<Consulta />} />
           <Route path="*" element={<Navigate to="/agenda" replace />} />
         </Routes>
       </main>
