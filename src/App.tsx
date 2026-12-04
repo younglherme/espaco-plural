@@ -6,6 +6,8 @@ import { DadosProvider, useDados } from './lib/dados'
 import { apagarDemo } from './lib/demoRepo'
 import Login from './pages/Login'
 import Agenda from './pages/Agenda'
+import Profissionais from './pages/Profissionais'
+import ProfissionalDetalhe from './pages/ProfissionalDetalhe'
 import Salas from './pages/Salas'
 
 export default function App() {
@@ -41,6 +43,7 @@ function Casca({ email }: { email: string | null }) {
         </div>
         <nav className="menu">
           <NavLink to="/agenda">Agenda</NavLink>
+          <NavLink to="/profissionais">Profissionais</NavLink>
           <NavLink to="/salas">Salas</NavLink>
         </nav>
         <div className="usuario">
@@ -63,6 +66,8 @@ function Casca({ email }: { email: string | null }) {
       <main className="conteudo">
         <Routes>
           <Route path="/agenda" element={<Agenda />} />
+          <Route path="/profissionais" element={<Profissionais />} />
+          <Route path="/profissionais/:id" element={<ProfissionalDetalhe />} />
           <Route path="/salas" element={<Salas />} />
           <Route path="*" element={<Navigate to="/agenda" replace />} />
         </Routes>
