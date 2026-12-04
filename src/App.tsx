@@ -61,7 +61,7 @@ function Casca({ email }: { email: string | null }) {
       </header>
       {!supabase && (
         <div className="aviso-demo">
-          Modo demonstração: os dados ficam somente neste navegador. Para usar de verdade, conecte o Supabase (veja o LEIA-ME).
+          Modo demonstração: os dados ficam somente neste navegador. Para usar de verdade, conecte o Supabase (veja o README).
         </div>
       )}
       {erro && <div className="erro-geral">Erro ao carregar dados: {erro}</div>}
