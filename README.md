@@ -1,6 +1,6 @@
 # Espaço Plural · Sistema de gestão
 
-Sistema web (que também pode ser instalado no celular, como aplicativo) para a agenda, as salas e os profissionais do Espaço Plural.
+Sistema web para a agenda, as salas e os profissionais do Espaço Plural. Funciona pelo navegador, tanto no computador quanto no celular: basta abrir o endereço do sistema e entrar com e-mail e senha. Não é preciso instalar nada nem baixar aplicativo.
 
 **Etapa 1 (pronta):** cadastro de salas, cadastro de profissionais e agenda.
 Próximas etapas: financeiro, clientes e orçamentos, relatórios, segurança e backup.
@@ -62,10 +62,11 @@ Depois abra o endereço que aparecer (normalmente http://localhost:5173).
 
 Para rodar no computador já ligado ao Supabase, copie `.env.example` para `.env` e preencha os mesmos dois valores.
 
-### 3. Instalar no celular
+### 3. Usar no celular
 
-- **Android (Chrome):** abra o endereço, toque no menu ⋮ e em **Instalar aplicativo**.
-- **iPhone (Safari):** abra o endereço, toque em **Compartilhar** e em **Adicionar à Tela de Início**.
+Abra o endereço do sistema no navegador do celular (Chrome, Safari etc.) e entre com e-mail e senha. As telas se ajustam ao tamanho do celular.
+
+Opcional: para abrir mais rápido, dá para criar um atalho na tela inicial (Chrome: menu ⋮ > **Adicionar à tela inicial**; Safari: **Compartilhar** > **Adicionar à Tela de Início**). É só um atalho para o mesmo site.
 
 ### Atenção ao plano grátis do Supabase
 
@@ -81,4 +82,4 @@ src/pages/               telas: Agenda, Profissionais, Salas, Consulta, Login
 src/components/          formulários, visões dia/semana/mês e histórico
 ```
 
-Tecnologias: React, TypeScript, Vite, PWA (vite-plugin-pwa), Supabase.
+Tecnologias: React, TypeScript, Vite e Supabase. O vite-plugin-pwa só permite o atalho opcional na tela inicial e carregamento mais rápido; o sistema continua sendo um site.
