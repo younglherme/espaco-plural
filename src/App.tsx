@@ -5,6 +5,7 @@ import { supabase } from './lib/supabaseRepo'
 import { DadosProvider, useDados } from './lib/dados'
 import { apagarDemo } from './lib/demoRepo'
 import Login from './pages/Login'
+import Agenda from './pages/Agenda'
 import Salas from './pages/Salas'
 
 export default function App() {
@@ -39,6 +40,7 @@ function Casca({ email }: { email: string | null }) {
           <span>Espaço Plural</span>
         </div>
         <nav className="menu">
+          <NavLink to="/agenda">Agenda</NavLink>
           <NavLink to="/salas">Salas</NavLink>
         </nav>
         <div className="usuario">
@@ -60,8 +62,9 @@ function Casca({ email }: { email: string | null }) {
       {erro && <div className="erro-geral">Erro ao carregar dados: {erro}</div>}
       <main className="conteudo">
         <Routes>
+          <Route path="/agenda" element={<Agenda />} />
           <Route path="/salas" element={<Salas />} />
-          <Route path="*" element={<Navigate to="/salas" replace />} />
+          <Route path="*" element={<Navigate to="/agenda" replace />} />
         </Routes>
       </main>
     </div>
